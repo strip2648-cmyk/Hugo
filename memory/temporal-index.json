@@ -45,17 +45,17 @@
     },
     "dade263a39de480a": {
       "learned_at": "2026-09-20T18:14:14.032Z",
-      "updated_at": "2026-12-10T13:39:10.221Z",
+      "updated_at": "2026-12-11T08:59:15.372Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 243
+      "revision": 244
     },
     "79e857020c9b63d3": {
       "learned_at": "2026-09-20T18:14:14.040Z",
-      "updated_at": "2026-12-10T13:39:10.694Z",
+      "updated_at": "2026-12-11T08:59:15.942Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 243
+      "revision": 244
     },
     "c7abeddb7ccb08aa": {
       "learned_at": "2026-09-20T18:14:14.046Z",
@@ -73,10 +73,10 @@
     },
     "ed94e94d8029b252": {
       "learned_at": "2026-09-20T18:14:14.058Z",
-      "updated_at": "2026-12-10T13:39:11.165Z",
+      "updated_at": "2026-12-11T08:59:16.512Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 243
+      "revision": 244
     },
     "b09a1978f052368d": {
       "learned_at": "2026-09-20T18:14:14.068Z",
@@ -136,94 +136,94 @@
     },
     "e752e9acf6856bb8": {
       "learned_at": "2026-09-20T18:14:14.178Z",
-      "updated_at": "2026-12-10T13:39:13.060Z",
+      "updated_at": "2026-12-11T08:59:18.797Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 243
+      "revision": 244
     },
     "a0c8595280928620": {
       "learned_at": "2026-09-20T18:14:14.504Z",
-      "updated_at": "2026-12-10T13:39:18.031Z",
+      "updated_at": "2026-12-11T08:59:24.555Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 486
+      "revision": 488
     },
     "b39c428a0b3a1be5": {
       "learned_at": "2026-09-20T18:14:14.522Z",
-      "updated_at": "2026-12-10T13:39:15.071Z",
+      "updated_at": "2026-12-11T08:59:21.093Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "758835785f46f247": {
       "learned_at": "2026-09-20T18:14:14.541Z",
-      "updated_at": "2026-12-10T13:39:15.306Z",
+      "updated_at": "2026-12-11T08:59:21.378Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "89a0ca39e32925b2": {
       "learned_at": "2026-09-20T18:14:14.558Z",
-      "updated_at": "2026-12-10T13:39:15.541Z",
+      "updated_at": "2026-12-11T08:59:21.660Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "11687d3a2882451d": {
       "learned_at": "2026-09-20T18:14:14.666Z",
-      "updated_at": "2026-12-10T13:39:15.776Z",
+      "updated_at": "2026-12-11T08:59:21.945Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "2bf7e99dcfea48e4": {
       "learned_at": "2026-09-20T18:14:14.687Z",
-      "updated_at": "2026-12-10T13:39:16.010Z",
+      "updated_at": "2026-12-11T08:59:22.232Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "bc959b283e83d7e5": {
       "learned_at": "2026-09-20T18:14:14.710Z",
-      "updated_at": "2026-12-10T13:39:16.249Z",
+      "updated_at": "2026-12-11T08:59:22.515Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "87a427446e858453": {
       "learned_at": "2026-09-20T18:14:14.744Z",
-      "updated_at": "2026-12-10T13:39:16.486Z",
+      "updated_at": "2026-12-11T08:59:22.814Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "53bf5d93347d3c5e": {
       "learned_at": "2026-09-20T18:14:14.778Z",
-      "updated_at": "2026-12-10T13:39:16.738Z",
+      "updated_at": "2026-12-11T08:59:23.109Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "cb8b1b8a9d22d752": {
       "learned_at": "2026-09-20T18:14:14.814Z",
-      "updated_at": "2026-12-10T13:39:16.998Z",
+      "updated_at": "2026-12-11T08:59:23.407Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "75c344552b065540": {
       "learned_at": "2026-09-20T18:14:14.933Z",
-      "updated_at": "2026-12-10T13:39:17.289Z",
+      "updated_at": "2026-12-11T08:59:23.703Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "34b74e7764e4db01": {
       "learned_at": "2026-09-20T18:14:14.966Z",
-      "updated_at": "2026-12-10T13:39:17.530Z",
+      "updated_at": "2026-12-11T08:59:23.987Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "d0318300242e9a57": {
       "learned_at": "2026-09-20T18:14:14.999Z",
@@ -234,38 +234,38 @@
     },
     "7b8989bedb086066": {
       "learned_at": "2026-09-20T18:14:15.061Z",
-      "updated_at": "2026-12-10T13:39:18.280Z",
+      "updated_at": "2026-12-11T08:59:24.843Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "678b6deec1b5fde6": {
       "learned_at": "2026-09-20T18:14:15.100Z",
-      "updated_at": "2026-12-10T13:39:18.772Z",
+      "updated_at": "2026-12-11T08:59:25.408Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "762fecba3fc4a089": {
       "learned_at": "2026-09-20T18:14:15.139Z",
-      "updated_at": "2026-12-10T13:39:19.012Z",
+      "updated_at": "2026-12-11T08:59:25.688Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "f0011fb8b1c251f9": {
       "learned_at": "2026-09-20T18:14:15.182Z",
-      "updated_at": "2026-12-10T13:39:19.248Z",
+      "updated_at": "2026-12-11T08:59:25.968Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "8d88985daac2a11a": {
       "learned_at": "2026-09-20T18:14:15.221Z",
-      "updated_at": "2026-12-10T13:39:19.489Z",
+      "updated_at": "2026-12-11T08:59:26.257Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 243
+      "revision": 244
     },
     "8e94d1c24b3f7ac6": {
       "learned_at": "2026-09-20T18:14:15.263Z",
@@ -276,31 +276,31 @@
     },
     "364fd675615cf76c": {
       "learned_at": "2026-09-20T18:14:15.608Z",
-      "updated_at": "2026-12-10T13:39:19.979Z",
+      "updated_at": "2026-12-11T08:59:26.860Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "78df0f523182b44f": {
       "learned_at": "2026-09-20T18:14:15.682Z",
-      "updated_at": "2026-12-10T13:39:20.214Z",
+      "updated_at": "2026-12-11T08:59:27.174Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "983fa4abdfaaa659": {
       "learned_at": "2026-09-20T18:14:15.746Z",
-      "updated_at": "2026-12-10T13:39:20.449Z",
+      "updated_at": "2026-12-11T08:59:27.502Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "10643623a6e0ab21": {
       "learned_at": "2026-09-20T18:14:15.821Z",
-      "updated_at": "2026-12-10T13:39:20.687Z",
+      "updated_at": "2026-12-11T08:59:27.787Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "6a959b274f459cc3": {
       "learned_at": "2026-09-20T18:14:16.182Z",
@@ -311,241 +311,241 @@
     },
     "5308f48a5d01f97c": {
       "learned_at": "2026-09-20T18:14:16.249Z",
-      "updated_at": "2026-12-10T13:39:21.160Z",
+      "updated_at": "2026-12-11T08:59:28.359Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "9c11991f7906a34d": {
       "learned_at": "2026-09-20T18:14:16.344Z",
-      "updated_at": "2026-12-10T13:39:21.396Z",
+      "updated_at": "2026-12-11T08:59:28.642Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "23b6a0bd12af66b1": {
       "learned_at": "2026-09-20T18:14:16.456Z",
-      "updated_at": "2026-12-10T13:39:21.634Z",
+      "updated_at": "2026-12-11T08:59:28.925Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "6f60f6ca346e5429": {
       "learned_at": "2026-09-20T18:14:16.516Z",
-      "updated_at": "2026-12-10T13:39:21.867Z",
+      "updated_at": "2026-12-11T08:59:29.209Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "8fb38b0583b65a32": {
       "learned_at": "2026-09-20T18:14:16.724Z",
-      "updated_at": "2026-12-10T13:39:22.105Z",
+      "updated_at": "2026-12-11T08:59:29.493Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "f6a8e63b67625df3": {
       "learned_at": "2026-09-20T18:14:16.795Z",
-      "updated_at": "2026-12-10T13:39:22.338Z",
+      "updated_at": "2026-12-11T08:59:29.778Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "2ada16239b08d5aa": {
       "learned_at": "2026-09-20T18:14:16.868Z",
-      "updated_at": "2026-12-10T13:39:22.578Z",
+      "updated_at": "2026-12-11T08:59:30.067Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "1f3423e416d88e7c": {
       "learned_at": "2026-09-20T18:14:16.938Z",
-      "updated_at": "2026-12-10T13:39:22.814Z",
+      "updated_at": "2026-12-11T08:59:30.353Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "f1b32e0d0eccb04f": {
       "learned_at": "2026-09-20T18:14:17.042Z",
-      "updated_at": "2026-12-10T13:39:23.047Z",
+      "updated_at": "2026-12-11T08:59:30.636Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "a01e9b11fa0fa7f2": {
       "learned_at": "2026-09-20T18:14:17.143Z",
-      "updated_at": "2026-12-10T13:39:23.287Z",
+      "updated_at": "2026-12-11T08:59:30.922Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "1a2e99ada8c65b53": {
       "learned_at": "2026-09-20T18:14:17.286Z",
-      "updated_at": "2026-12-10T13:39:23.526Z",
+      "updated_at": "2026-12-11T08:59:31.215Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "b24c158e47be695f": {
       "learned_at": "2026-09-20T18:14:17.403Z",
-      "updated_at": "2026-12-10T13:39:23.762Z",
+      "updated_at": "2026-12-11T08:59:31.500Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "18f577689ad51cdb": {
       "learned_at": "2026-09-20T18:14:17.497Z",
-      "updated_at": "2026-12-10T13:39:24.059Z",
+      "updated_at": "2026-12-11T08:59:31.782Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "cfb12170ee58390e": {
       "learned_at": "2026-09-20T18:14:17.827Z",
-      "updated_at": "2026-12-10T13:39:24.294Z",
+      "updated_at": "2026-12-11T08:59:32.067Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "a5144a1f89671949": {
       "learned_at": "2026-09-20T18:14:17.911Z",
-      "updated_at": "2026-12-10T13:39:24.528Z",
+      "updated_at": "2026-12-11T08:59:32.354Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 243
+      "revision": 244
     },
     "44418c42aba7b93e": {
       "learned_at": "2026-09-20T18:14:18.449Z",
-      "updated_at": "2026-12-10T13:39:25.507Z",
+      "updated_at": "2026-12-11T08:59:33.037Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "095a6c541ae48732": {
       "learned_at": "2026-09-20T18:14:18.612Z",
-      "updated_at": "2026-12-10T13:39:25.742Z",
+      "updated_at": "2026-12-11T08:59:33.361Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "fa17173382a242df": {
       "learned_at": "2026-09-20T18:14:18.803Z",
-      "updated_at": "2026-12-10T13:39:25.988Z",
+      "updated_at": "2026-12-11T08:59:33.664Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "f13a316bf0c57796": {
       "learned_at": "2026-09-20T18:14:18.911Z",
-      "updated_at": "2026-12-10T13:39:26.221Z",
+      "updated_at": "2026-12-11T08:59:33.946Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "88f451625feccced": {
       "learned_at": "2026-09-20T18:14:19.497Z",
-      "updated_at": "2026-12-10T13:39:26.454Z",
+      "updated_at": "2026-12-11T08:59:34.230Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "61cfcb4be060cb76": {
       "learned_at": "2026-09-20T18:14:19.607Z",
-      "updated_at": "2026-12-10T13:39:26.690Z",
+      "updated_at": "2026-12-11T08:59:34.513Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "e500e8694b8b4841": {
       "learned_at": "2026-09-20T18:14:19.728Z",
-      "updated_at": "2026-12-10T13:39:26.924Z",
+      "updated_at": "2026-12-11T08:59:34.794Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "fb9d3b1c2c4a5af9": {
       "learned_at": "2026-09-20T18:14:19.928Z",
-      "updated_at": "2026-12-10T13:39:27.159Z",
+      "updated_at": "2026-12-11T08:59:35.081Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "d638a8263210736d": {
       "learned_at": "2026-09-20T18:14:20.073Z",
-      "updated_at": "2026-12-10T13:39:27.391Z",
+      "updated_at": "2026-12-11T08:59:35.363Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "c9ae50e5e0f26271": {
       "learned_at": "2026-09-20T18:14:20.363Z",
-      "updated_at": "2026-12-10T13:39:27.624Z",
+      "updated_at": "2026-12-11T08:59:35.646Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "60a6e35f1c779338": {
       "learned_at": "2026-09-20T18:14:20.573Z",
-      "updated_at": "2026-12-10T13:39:28.088Z",
+      "updated_at": "2026-12-11T08:59:36.213Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 484
+      "revision": 486
     },
     "29e76f577d0d570b": {
       "learned_at": "2026-09-20T18:14:20.808Z",
-      "updated_at": "2026-12-10T13:39:28.321Z",
+      "updated_at": "2026-12-11T08:59:36.497Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "278c0399bb8964dd": {
       "learned_at": "2026-09-20T18:14:21.124Z",
-      "updated_at": "2026-12-10T13:39:28.559Z",
+      "updated_at": "2026-12-11T08:59:36.782Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "3d4b82a97bce5c88": {
       "learned_at": "2026-09-20T18:14:21.640Z",
-      "updated_at": "2026-12-10T13:39:28.791Z",
+      "updated_at": "2026-12-11T08:59:37.062Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "0749dfd3d9f78e91": {
       "learned_at": "2026-09-20T18:14:21.802Z",
-      "updated_at": "2026-12-10T13:39:29.024Z",
+      "updated_at": "2026-12-11T08:59:37.346Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "f8c9b359976b291a": {
       "learned_at": "2026-09-20T18:14:22.244Z",
-      "updated_at": "2026-12-10T13:39:29.258Z",
+      "updated_at": "2026-12-11T08:59:37.631Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "b15b40fc045e2aba": {
       "learned_at": "2026-09-20T18:14:22.754Z",
-      "updated_at": "2026-12-10T13:39:29.492Z",
+      "updated_at": "2026-12-11T08:59:37.912Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "32160481caa933d1": {
       "learned_at": "2026-09-20T18:14:23.534Z",
-      "updated_at": "2026-12-10T13:39:29.733Z",
+      "updated_at": "2026-12-11T08:59:38.196Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "bbdc6df600fc7c87": {
       "learned_at": "2026-09-20T18:14:23.712Z",
-      "updated_at": "2026-12-10T13:39:29.967Z",
+      "updated_at": "2026-12-11T08:59:38.481Z",
       "supersedes": null,
       "source": "github:Hannibal046/Awesome-LLM",
-      "revision": 242
+      "revision": 243
     },
     "f1c6001be70f0ced": {
       "learned_at": "2026-09-20T18:14:24.547Z",
@@ -689,136 +689,136 @@
     },
     "9280c30e01acaa4f": {
       "learned_at": "2026-09-27T06:17:27.838Z",
-      "updated_at": "2026-12-10T13:39:09.739Z",
+      "updated_at": "2026-12-11T08:59:14.788Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "35bf2edba84b5a57": {
       "learned_at": "2026-09-27T06:17:28.126Z",
-      "updated_at": "2026-12-10T13:39:09.985Z",
+      "updated_at": "2026-12-11T08:59:15.086Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "dd7a3368be9654a0": {
       "learned_at": "2026-09-27T06:17:28.608Z",
-      "updated_at": "2026-12-10T13:39:10.457Z",
+      "updated_at": "2026-12-11T08:59:15.657Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "618135fc242dc0b6": {
       "learned_at": "2026-09-27T06:17:29.093Z",
-      "updated_at": "2026-12-10T13:39:10.930Z",
+      "updated_at": "2026-12-11T08:59:16.228Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "1e124ee8422469e8": {
       "learned_at": "2026-09-27T06:17:29.582Z",
-      "updated_at": "2026-12-10T13:39:11.404Z",
+      "updated_at": "2026-12-11T08:59:16.796Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "167e1807589a25d1": {
       "learned_at": "2026-09-27T06:17:29.835Z",
-      "updated_at": "2026-12-10T13:39:11.644Z",
+      "updated_at": "2026-12-11T08:59:17.084Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "05cac1e5436d525e": {
       "learned_at": "2026-09-27T06:17:30.111Z",
-      "updated_at": "2026-12-10T13:39:11.880Z",
+      "updated_at": "2026-12-11T08:59:17.369Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "7f877b2f94338665": {
       "learned_at": "2026-09-27T06:17:30.383Z",
-      "updated_at": "2026-12-10T13:39:12.115Z",
+      "updated_at": "2026-12-11T08:59:17.654Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "317adb780805b417": {
       "learned_at": "2026-09-27T06:17:30.649Z",
-      "updated_at": "2026-12-10T13:39:12.350Z",
+      "updated_at": "2026-12-11T08:59:17.939Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "c0021e5caf390954": {
       "learned_at": "2026-09-27T06:17:30.929Z",
-      "updated_at": "2026-12-10T13:39:12.587Z",
+      "updated_at": "2026-12-11T08:59:18.225Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "d62626cddbbe4046": {
       "learned_at": "2026-09-27T06:17:31.208Z",
-      "updated_at": "2026-12-10T13:39:12.821Z",
+      "updated_at": "2026-12-11T08:59:18.511Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "6ca4b0f974d98158": {
       "learned_at": "2026-09-27T06:17:31.783Z",
-      "updated_at": "2026-12-10T13:39:13.293Z",
+      "updated_at": "2026-12-11T08:59:19.082Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "e72c5b86473e85d3": {
       "learned_at": "2026-09-27T06:17:32.089Z",
-      "updated_at": "2026-12-10T13:39:13.527Z",
+      "updated_at": "2026-12-11T08:59:19.366Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "0ae5cd95ec1eb6cc": {
       "learned_at": "2026-09-27T06:17:32.379Z",
-      "updated_at": "2026-12-10T13:39:13.762Z",
+      "updated_at": "2026-12-11T08:59:19.650Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "4289bf9964cdd9cb": {
       "learned_at": "2026-09-27T06:17:32.688Z",
-      "updated_at": "2026-12-10T13:39:13.997Z",
+      "updated_at": "2026-12-11T08:59:19.933Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "6fcc99cbe1fb8959": {
       "learned_at": "2026-09-27T06:17:33.010Z",
-      "updated_at": "2026-12-10T13:39:14.232Z",
+      "updated_at": "2026-12-11T08:59:20.217Z",
       "supersedes": null,
       "source": "github:punkpeye/awesome-mcp-servers",
-      "revision": 217
+      "revision": 218
     },
     "da53b9bac1833f3f": {
       "learned_at": "2026-10-12T00:22:58.099Z",
-      "updated_at": "2026-12-10T13:39:20.924Z",
+      "updated_at": "2026-12-11T08:59:28.071Z",
       "supersedes": null,
       "source": "github:steven2358/awesome-generative-ai",
-      "revision": 161
+      "revision": 162
     },
     "b67febe2344fba5a": {
       "learned_at": "2026-11-11T13:47:01.354Z",
-      "updated_at": "2026-12-10T13:39:17.788Z",
+      "updated_at": "2026-12-11T08:59:24.273Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 58
+      "revision": 59
     },
     "66929535c0541bf9": {
       "learned_at": "2026-11-11T13:47:02.363Z",
-      "updated_at": "2026-12-10T13:39:18.525Z",
+      "updated_at": "2026-12-11T08:59:25.127Z",
       "supersedes": null,
       "source": "github:kyrolabs/awesome-langchain",
-      "revision": 58
+      "revision": 59
     }
   }
 }
